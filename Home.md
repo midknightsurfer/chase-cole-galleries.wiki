@@ -2,7 +2,7 @@
 
 This website will be an ecommerce site for listing and selling high end used furniture built from scratch.
 
-## [Db Schema]
+## [Db Schema](https://github.com/midknightsurfer/chase-cole-galleries/wiki/Database-Schema)
 Tables outlined for the database, includes both main and optional features.
 
 ## [Feature List]
