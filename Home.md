@@ -1,4 +1,4 @@
-# Welcome to the Chase Cole Galleries wiki!
+Welcome to the Chase Cole Galleries wiki!
 
 This website will be an ecommerce site for listing and selling high end used furniture built from scratch.
 
