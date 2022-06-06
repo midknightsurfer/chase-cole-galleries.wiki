@@ -1,0 +1,15 @@
+# Welcome to the Chase Cole Galleries wiki!
+
+This website will be an ecommerce site for listing and selling high end used furniture built from scratch.
+
+## [Db Schema]
+Tables outlined for the database, includes both main and optional features.
+
+## [Feature List]
+This page will detail all the main features and future optional features to be implemented in the site.
+
+## [User Stories]
+Here I will detail the user situations and interface items that will solve their issues to make the site truly user friendly.
+
+## [Wireframes]
+An outline of the website with style guides and concept recommendations. 
