@@ -1,5 +1,5 @@
-## Schema of the database:
+# Schema of the database:
 
 
 
-## Database Relationships:
+# Database Relationships:
