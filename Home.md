@@ -5,7 +5,7 @@ This website will be an ecommerce site for listing and selling high end used fur
 ## [Db Schema](https://github.com/midknightsurfer/chase-cole-galleries/wiki/Database-Schema)
 Tables outlined for the database, includes both main and optional features.
 
-## [Feature List]
+## [Feature List](https://github.com/midknightsurfer/chase-cole-galleries/wiki/Feature-List)
 This page will detail all the main features and future optional features to be implemented in the site.
 
 ## [User Stories]
