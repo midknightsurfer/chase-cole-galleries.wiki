@@ -61,21 +61,22 @@
 
 ***
 
-# Cart
+# Orders
 
 ### Create
 
 - As a logged in user, I want to be able to add furniture to the shopping cart.
   - I would like a button on the a specific listings page that I can click to add the item to my cart.
-    - When I enter invalid information, I would like to be notified.
+
 ### Read
 
 - As a logged in user, I would like to be able to view the item in the cart by opening the cart sidebar
-  - On the cart side bar I would like to be able to open the cart review page and advance to checkout. 
+  - On the cart side bar I would like to be able to open the cart review page and advance to checkout.
+  - After an order has been processed, I would like the ability to see the details of the order including the status.
 
-### Delete
+### Delete/Edit
 
-- As a logged in user, I want to be able to delete or edit the items I have added to the cart.
+- As a logged in user, I want to be able to delete or edit the items I have added to the cart or modify the order within a reasonable amount of time.
 
 ***
 
