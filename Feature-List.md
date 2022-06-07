@@ -12,9 +12,10 @@
 - Users will be able to delete and edit their listed furniture.
 - Users will be able to set the status and print bills of lading for completed orders
 
-## 3. Cart Management (Full Crud)
+## 3. Order Management (Full Crud)
 - Users will be able to add items they wish to purchase to their cart.
 - Users will also be able to remove or edit items that they have previously added to their cart.
+- Users will be able to view their orders and have the status updated.
 
 ## 4. (Bonus) Furniture Refinishing Blog (Full Crud)
 - Users will be able to feature images and descriptions of custom refinishing jobs they have applied to furniture.
