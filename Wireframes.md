@@ -1,5 +1,3 @@
-# Wireframes
-
 Doing a clone of https://www.wayfair.com/furniture/cat/furniture-c45974.html
 
 ![image](https://user-images.githubusercontent.com/68219912/172419294-1dd88b52-6e5d-4a26-a5e1-7d083420aa7b.png)
