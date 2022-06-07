@@ -11,5 +11,5 @@ This page will detail all the main features and future optional features to be i
 ## [User Stories](https://github.com/midknightsurfer/chase-cole-galleries/wiki/User-Stories)
 Here I will detail the user situations and interface items that will solve their issues to make the site truly user friendly.
 
-## [Wireframes]
-An outline of the website with style guides and concept recommendations. 
+## [Wireframes](https://github.com/midknightsurfer/chase-cole-galleries/wiki/Wireframes)
+Screenshots of the website I plan to clone. 
